@@ -1,0 +1,22 @@
+audit_check,value
+Raw rows,1065
+Actual data rows,1060
+Footer / non-data rows,5
+Unique countries,265
+Unique country names,265
+Unique indicators,4
+Unique indicator names,4
+Expected year count,11
+Actual year count,11
+Years covered,2015–2025
+Exact duplicate rows in actual data,0
+Business-key duplicate groups,0
+Business-key duplicate rows,0
+Country code → multiple names,0
+Country name → multiple codes,0
+Country code/name consistency,CLEAN
+Total missing cells,0
+Placeholder cells,3519
+2025 numeric observations,0
+Metadata-only records,5
+Dataset-only records,0

@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Jupyter
+.jupyter/
+
+# Local secrets
+.env
+*.env
+
+
+# Large generated datasets - retained locally
+Python/ETL/Integrated/Semiconductor_Supply_Chain_Integrated.csv
+Python/Data_Cleaning/UNComtrade/Merged/UNComtrade_Master_Cleaned.csv
+
+# Raw source datasets - retained locally
+Raw_Data/UNComtrade/*.csv
+Raw_Data/WorldBank/WorldBank_Technology_Trade.csv
+
+
+# Large generated datasets - retained locally
+Python/ETL/Integrated/Semiconductor_Supply_Chain_Integrated.csv
+Python/Data_Cleaning/UNComtrade/Merged/Semiconductor_Supply_Chain_Master_Cleaned.csv
+Python/Data_Cleaning/UNComtrade/Merged/UNComtrade_Master_Cleaned.csv
+Python/Data_Cleaning/UNComtrade/Yearly_Cleaned/*.csv
+
+# Raw source datasets - retained locally
+Raw_Data/UNComtrade/*.csv
+Raw_Data/WorldBank/WorldBank_Technology_Trade.csv
+
