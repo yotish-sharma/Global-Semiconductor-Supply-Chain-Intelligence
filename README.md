@@ -1,3 +1,5 @@
+<img width="1187" height="742" alt="image" src="https://github.com/user-attachments/assets/3a117386-990d-417a-bb10-07e6eb853347" />
+
 # **Global Semiconductor Supply Chain Intelligence**
 
 ##### An end-to-end data analytics project analyzing global semiconductor trade flows, market exposure, product concentration, trade dependency, and supply-chain risk using international trade data.
@@ -440,6 +442,10 @@
 
 ##### 5\. Review the final insights and business implications documented in the project documentation.
 
+<img width="1166" height="743" alt="image" src="https://github.com/user-attachments/assets/86d24373-30c0-4924-9b5d-6944408ab6f3" />
+
+
+<img width="1163" height="745" alt="image" src="https://github.com/user-attachments/assets/b17e36ba-3a03-495f-8a59-3025f51a5944" />
 
 
 ### **👤 Author**
@@ -459,4 +465,3 @@
 ##### 
 
 ##### Python • SQL • PostgreSQL • Power BI • Pandas • NumPy • Data Analysis • Business Intelligence • Data Visualization
-
